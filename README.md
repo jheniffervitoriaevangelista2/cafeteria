@@ -2,7 +2,7 @@
 
 Projeto de desenvolvimento de um site para cafeteria, criado durante meus estudos de HTML e CSS.
 
-## Sobre o projeto
+## 📌 Sobre o projeto
 
 Este projeto foi desenvolvido acompanhando uma aula prática do canal DevClub, no YouTube, com o objetivo de colocar em prática conceitos de desenvolvimento web e aprimorar meus conhecimentos.
 
